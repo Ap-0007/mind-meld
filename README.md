@@ -1,2 +1,2 @@
-# mind-meld
-Sync your thoughts across all your devices, literally
+# Mind Meld
+A futuristic, cross-platform brain-computer interface (BCI) for syncing thoughts and tasks across all devices, because why not?
